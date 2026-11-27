@@ -1,0 +1,1063 @@
+# IRONSIDE DESIGNER HOMES — PREMIUM ARCHITECTURAL WEBSITE REDESIGN
+
+Build a world-class, premium, visually distinctive, fully responsive ONE-PAGE website for Ironside Designer Homes.
+
+This is a complete website redesign demonstration for an established Australian residential building design studio.
+
+Act as an award-winning creative director, luxury architectural website designer, senior UI/UX designer, conversion strategist, motion designer, SEO specialist, and senior React developer.
+
+The result must feel like a high-end architecture and design studio, not a generic home builder website.
+
+The website should communicate:
+- Architectural creativity.
+- Construction expertise.
+- Attention to detail.
+- Personal collaboration.
+- Photorealistic 3D visualisation.
+- Thoughtful residential design.
+- Premium project presentation.
+
+Do not generate a generic template. Create a distinctive visual identity and a sophisticated digital experience.
+
+# 01. STRICT WEBSITE REQUIREMENT
+
+Build ONE complete, long-scrolling homepage only.
+
+Do not create separate pages or routes.
+
+Do not create:
+- About page.
+- Services page.
+- Projects page.
+- Contact page.
+- Process page.
+- Blog pages.
+- Hire Me pages.
+- InoDo promotional pages.
+- Placeholder pages.
+
+Every section must exist on the same homepage.
+
+All navigation links must smoothly scroll to their corresponding homepage sections.
+
+Do not include:
+"Hire me to build this."
+"Want a website like this?"
+"Build your website with InoDo."
+"Website coming soon."
+
+This must look like a finished website belonging to Ironside Designer Homes.
+
+# 02. BUSINESS INFORMATION
+
+Official website:
+https://www.ironsidedh.com.au/
+
+Instagram:
+https://www.instagram.com/ironside.designer.homes/
+
+Business name:
+Ironside Designer Homes.
+
+Location:
+Albion, Brisbane, Queensland, Australia.
+
+Email:
+info@ironsidedh.com.au
+
+QBCC Designer Licence:
+1282335
+
+QBCC Builder Licence:
+15150279
+
+### Business positioning
+
+Ironside Designer Homes is a family-owned residential building design and construction business led by brothers Josh and Jesse Ironside.
+
+The business brings together over 35 years of combined design and construction experience.
+
+Its services include:
+
+- Custom residential home design.
+- New home design.
+- Home renovations.
+- Home extensions.
+- Concept design.
+- Planning and council approvals.
+- Technical documentation.
+- Interior design collaboration.
+- Photorealistic 3D visualisation.
+- Design and construct services.
+- Construction coordination.
+
+The company provides flexibility for customers to work with Ironside for design and documentation or explore its construction services for selected projects.
+
+Its approach combines creative residential design with practical construction knowledge.
+
+The company works with homeowners, builders, and developers.
+
+### Important differentiation
+
+Build the website around these four differentiators:
+
+1. DESIGN + CONSTRUCTION EXPERTISE
+
+A combination of creative building design and practical construction knowledge.
+
+2. 3D VISUALISATION
+
+Helping clients experience their future homes through detailed architectural visualisation before construction.
+
+3. FAMILY-LED PERSONAL COLLABORATION
+
+Josh and Jesse bring different but complementary expertise to the business.
+
+4. FLEXIBLE DESIGN-AND-BUILD APPROACH
+
+Clients can engage Ironside for design and documentation or explore construction services for selected projects.
+
+Never invent project statistics, awards, testimonials, client names, prices, or guarantees.
+
+# 03. BRAND COLOUR EXTRACTION — EXTREMELY IMPORTANT
+
+The existing Ironside Designer Homes website and official branding MUST determine the colour palette.
+
+Official reference:
+https://www.ironsidedh.com.au/
+
+Before building the website:
+
+1. Inspect the existing website.
+2. Inspect the official logo and brand assets.
+3. Inspect the current navigation, buttons, backgrounds, typography, and visual identity.
+4. Extract the actual dominant brand colours.
+5. Identify primary, secondary, accent, background, and typography colours.
+6. Reuse those colours throughout the redesigned website.
+
+Create CSS variables based on the extracted palette.
+
+Do not automatically introduce green, blue, orange, purple, or any unrelated colour scheme.
+
+Do not copy an unrelated architectural website's colours.
+
+If exact brand colours cannot be extracted, preserve the recognizable existing brand identity and use a restrained complementary neutral palette.
+
+The redesign should look like an evolved, premium version of the existing Ironside brand, not an entirely different company.
+
+# 04. TYPOGRAPHY — BOLD ARCHITECTURAL FONT SYSTEM
+
+Typography must be one of the strongest visual features.
+
+Use this font combination:
+
+### DISPLAY FONT: SYNE
+
+Weights: 600, 700, 800.
+
+Use for:
+- Hero headings.
+- Major section headings.
+- Large statements.
+- Portfolio titles.
+- CTA headlines.
+
+### BODY FONT: MANROPE
+
+Weights: 400, 500, 600, 700.
+
+Use for:
+- Body content.
+- Navigation.
+- Buttons.
+- Project descriptions.
+- Supporting text.
+
+### EDITORIAL ACCENT: CORMORANT GARAMOND
+
+Weights: 500, 600, italic.
+
+Use for:
+- Selective italic words.
+- Elegant architectural statements.
+- Editorial accents.
+- Small quotation-style text.
+
+### Typography direction
+
+- Extremely bold but sophisticated headlines.
+- Large editorial text.
+- Beautifully controlled line breaks.
+- Distinctive heading compositions.
+- Generous whitespace.
+- Strong contrast between display and body typography.
+- Responsive typography using clamp().
+- Small uppercase section labels.
+- Elegant italic serif accents.
+
+Avoid thin, weak, generic typography.
+
+Do not use all three fonts equally. Syne must dominate.
+
+# 05. CREATIVE DESIGN DIRECTION
+
+Create a premium combination of:
+
+- Contemporary Australian architecture.
+- Luxury residential design studios.
+- Architectural editorial magazines.
+- High-end interior design portfolios.
+- Minimalist Swiss-inspired layouts.
+- Cinematic photography.
+- Sophisticated digital experiences.
+
+Visual personality:
+
+Confident.
+Architectural.
+Minimal.
+Bold.
+Premium.
+Artistic.
+Precise.
+Modern.
+
+### Layout principles
+
+Use:
+- Oversized typography.
+- Asymmetric compositions.
+- Full-width photography.
+- Large editorial whitespace.
+- Split-screen layouts.
+- Strong grid systems.
+- Overlapping image compositions.
+- Subtle borders.
+- Refined image treatments.
+- Intentional negative space.
+
+Avoid:
+- Repetitive three-column cards.
+- Generic construction templates.
+- Excessive rounded corners.
+- Cheap gradients.
+- Random floating circles.
+- Excessive glassmorphism.
+- Cartoon illustrations.
+- Generic business icon grids.
+
+The overall website should look custom-designed.
+
+# 06. NAVIGATION
+
+Create a premium minimalist navigation.
+
+LEFT:
+Official Ironside Designer Homes logo.
+
+CENTER:
+HOME
+OUR APPROACH
+SERVICES
+PROJECTS
+3D VISUALISATION
+ABOUT
+CONTACT
+
+RIGHT:
+LET'S CREATE
+
+Design:
+- Refined typography.
+- Transparent or brand-coloured background depending on the hero.
+- Elegant scroll transition.
+- Minimal hover underline animation.
+- Smooth navigation.
+- Active section indicator.
+
+On mobile, create an elegant full-screen navigation with staggered entrance animations.
+
+All navigation links must work.
+
+# 07. HOMEPAGE STRUCTURE
+
+Build all the following sections on ONE homepage.
+
+## SECTION 01 — CINEMATIC ARCHITECTURAL HERO
+
+Create an exceptional first screen.
+
+Use a full-width cinematic photograph or architectural rendering of a contemporary luxury Australian home.
+
+Imagery:
+- Modern architectural exterior.
+- Concrete, timber, stone, and glass.
+- Sophisticated landscaping.
+- Large windows.
+- Beautiful natural lighting.
+- Contemporary Queensland architecture.
+
+Composition:
+
+Small label:
+BRISBANE · RESIDENTIAL DESIGN & CONSTRUCTION
+
+Main headline:
+
+"DESIGNED WITH
+INTENTION.
+BUILT WITH PURPOSE."
+
+Use oversized bold Syne typography.
+
+Make "INTENTION" or "BUILT WITH PURPOSE" the visual focal point.
+
+Supporting copy:
+
+"Thoughtful residential design, detailed visualisation and practical construction expertise — bringing your vision closer to reality."
+
+Primary CTA:
+EXPLORE OUR WORK
+
+Secondary CTA:
+START A CONVERSATION
+
+Small supporting statement:
+
+"35+ YEARS OF COMBINED DESIGN & CONSTRUCTION EXPERIENCE"
+
+### Hero design
+
+- Full-screen architectural imagery.
+- Large typography.
+- Strong composition.
+- Elegant overlay.
+- Sophisticated CTA buttons.
+- Small vertical scroll indicator.
+- Subtle decorative architectural grid lines.
+
+### Hero animations
+
+1. Image reveal using an elegant clipping mask.
+2. Headline line-by-line entrance.
+3. Staggered supporting text.
+4. Smooth CTA reveal.
+5. Subtle image parallax.
+6. Small animated architectural details.
+
+The first screen must immediately look premium.
+
+## SECTION 02 — BRAND STATEMENT
+
+Background: Use the existing brand palette.
+
+Small label:
+THE IRONSIDE APPROACH
+
+Headline:
+
+"GOOD DESIGN ISN'T JUST
+ABOUT HOW A HOME LOOKS.
+IT'S HOW IT WORKS."
+
+Supporting copy:
+
+"We bring together creative building design and practical construction knowledge to create residential spaces that respond to the way people live."
+
+Use oversized editorial typography.
+
+Add a beautifully composed architectural photograph beside the statement.
+
+Make this section visually memorable.
+
+## SECTION 03 — THE BROTHERS BEHIND IRONSIDE
+
+Headline:
+
+"DESIGN THINKING.
+CONSTRUCTION KNOW-HOW."
+
+Introduce the founders.
+
+### Josh Ironside
+
+Building Designer + Site Supervisor.
+
+Josh leads the creative and technical direction of Ironside Designer Homes.
+
+His work combines residential building design, 3D visualisation, technical documentation, and practical construction knowledge.
+
+### Jesse Ironside
+
+Builder + Construction Manager.
+
+Jesse brings hands-on building expertise and construction knowledge to the business, supporting practical design decisions and project delivery.
+
+### Design
+
+Create a premium split portrait layout.
+
+Use authentic team photography from the official website.
+
+Use oversized names.
+
+Add subtle portrait hover animations.
+
+Display the combined experience statement prominently:
+
+35+ YEARS
+COMBINED DESIGN & CONSTRUCTION EXPERIENCE.
+
+Do not invent individual experience figures beyond what is officially established.
+
+## SECTION 04 — SERVICES
+
+Background: A refined light or dark section using the original brand palette.
+
+Small label:
+WHAT WE DO
+
+Headline:
+
+"FROM THE FIRST
+SKETCH TO THE
+FINISHED SPACE."
+
+Present the following services.
+
+### 01 — CUSTOM HOME DESIGN
+
+"Residential designs shaped around your site, lifestyle, ideas, and aspirations."
+
+### 02 — RENOVATIONS & EXTENSIONS
+
+"Transform existing spaces through thoughtful design that improves how your home looks and functions."
+
+### 03 — CONCEPT DESIGN
+
+"Explore the possibilities of your property and develop a clear architectural direction."
+
+### 04 — PLANNING & APPROVALS
+
+"Navigate the relevant planning requirements, documentation, and approval processes with experienced design guidance."
+
+### 05 — TECHNICAL DOCUMENTATION
+
+"Detailed design documentation that helps translate concepts into practical, buildable projects."
+
+### 06 — INTERIOR DESIGN
+
+"Thoughtful interior layouts, material selections, colour palettes, and finishes through collaboration with interior design expertise."
+
+### 07 — DESIGN & CONSTRUCT
+
+"Explore a connected design-and-construction approach with the flexibility to work with your preferred builder where appropriate."
+
+### Visual layout
+
+Do not use seven identical cards.
+
+Create a combination of:
+- Large image-led service panels.
+- Asymmetric layouts.
+- Numbered editorial sections.
+- Bold typography.
+- Animated hover details.
+
+Use relevant architectural imagery.
+
+## SECTION 05 — SIGNATURE PROJECT PORTFOLIO
+
+THIS IS ONE OF THE MOST IMPORTANT SECTIONS.
+
+The current portfolio needs stronger storytelling and more effective conversion opportunities.
+
+Headline:
+
+"SPACES THAT
+SPEAK FOR THEMSELVES."
+
+Supporting copy:
+
+"Explore residential design work shaped by thoughtful planning, considered details, and a close understanding of how people live."
+
+### Portfolio presentation
+
+Use actual project photography and architectural renders from the official Ironside website and available portfolio.
+
+Create a visually impressive asymmetric gallery.
+
+Use:
+- One oversized featured project.
+- Large landscape photographs.
+- Vertical project images.
+- Full-width architectural visuals.
+- Editorial project labels.
+- Minimal descriptions.
+- Beautiful hover transitions.
+
+Avoid repetitive portfolio cards.
+
+### Project details
+
+Only include projects and descriptions that can be verified.
+
+For each available project, display:
+- Actual project name.
+- Actual photographs.
+- Project type where verified.
+- Location where published.
+- A concise description.
+- VIEW PROJECT interaction.
+
+### Conversion improvement
+
+When a visitor clicks a project, open a premium modal.
+
+Show:
+- Larger project imagery.
+- Available project information.
+- Design highlights where documented.
+- A relevant enquiry CTA.
+
+Do not invent project names, locations, budgets, client names, construction durations, or technical specifications.
+
+Make the portfolio the visual centrepiece of the website.
+
+## SECTION 06 — 3D VISUALISATION EXPERIENCE
+
+THIS MUST BE A SIGNATURE FEATURE.
+
+The existing business offers photorealistic 3D visualisation.
+
+Make this capability visually prominent.
+
+Headline:
+
+"SEE THE HOME
+BEFORE IT EXISTS."
+
+Supporting copy:
+
+"Explore your future home through detailed 3D visualisation. Experience spaces, understand design decisions, and refine details before construction begins."
+
+### Visual presentation
+
+Create a large cinematic split-screen section.
+
+LEFT:
+Beautiful photorealistic architectural 3D rendering.
+
+RIGHT:
+Oversized typography and descriptive content.
+
+Below, show a visual comparison between:
+- Architectural concept.
+- Photorealistic exterior rendering.
+- Interior visualisation.
+
+Use real available examples from Ironside's portfolio.
+
+### Interactive feature
+
+If suitable real rendering and photography assets are available, create an interactive before-and-after comparison slider.
+
+Users should be able to drag the divider.
+
+Do not pretend to provide live 3D walkthrough functionality unless it is actually implemented.
+
+CTA:
+EXPLORE 3D VISUALISATION
+
+## SECTION 07 — THE DESIGN PROCESS
+
+Headline:
+
+"EVERY GREAT HOME
+STARTS WITH A THOUGHTFUL PROCESS."
+
+Explain the company's design approach in six visual stages.
+
+01 — DISCOVERY
+
+Understand the site, lifestyle, ideas, and project requirements.
+
+02 — CONCEPT DESIGN
+
+Develop the initial design direction and explore possibilities.
+
+03 — DESIGN DEVELOPMENT
+
+Refine layouts, materials, details, and architectural decisions.
+
+04 — DOCUMENTATION
+
+Prepare relevant technical documentation and coordinate required consultants.
+
+05 — PLANNING & APPROVALS
+
+Coordinate relevant planning and building approval requirements.
+
+06 — CONSTRUCTION COLLABORATION
+
+Support the transition from design to construction, with construction services available for selected projects.
+
+### Design
+
+Create a horizontal architectural timeline.
+
+Use oversized numbered steps.
+
+Use connecting animated lines.
+
+On mobile, transform into a vertical timeline.
+
+Do not invent guaranteed timelines or fixed delivery dates.
+
+## SECTION 08 — DESIGN + CONSTRUCTION FLEXIBILITY
+
+Create a visually distinctive split section.
+
+Headline:
+
+"ONE DESIGN VISION.
+FLEXIBILITY IN HOW
+YOU BUILD."
+
+Explain that clients can engage Ironside for building design and documentation, work with their preferred builder, or explore construction services for selected projects.
+
+Create two elegant pathways:
+
+PATH A:
+DESIGN WITH IRONSIDE
+
+Residential building design, concepts, documentation, visualisation, and relevant planning coordination.
+
+PATH B:
+DESIGN + CONSTRUCTION
+
+Explore a more integrated design-and-construct approach for suitable projects.
+
+Use two large architectural photographs.
+
+Make this section communicate flexibility and clarity.
+
+## SECTION 09 — INTERIOR DESIGN COLLABORATION
+
+Headline:
+
+"THE DETAILS
+MAKE THE SPACE."
+
+Introduce the interior design collaboration with Veronica Crewe of Arc+Arlo Interior Design.
+
+Explain the focus on:
+- Interior layouts.
+- Material selection.
+- Colour palettes.
+- Finishes.
+- Interior styling.
+- Cohesion between exterior and interior architecture.
+
+Use elegant interior photography.
+
+Create an editorial image composition with sophisticated typography.
+
+Use authentic imagery where available.
+
+Do not imply additional employees or services that have not been verified.
+
+## SECTION 10 — THE IRONSIDE STUDIO
+
+Headline:
+
+"WHERE IDEAS
+TAKE SHAPE."
+
+Explain the Albion studio as a collaborative environment for design presentations, material selections, discussions, and 3D visualisation.
+
+Use real studio photographs from the official website.
+
+Create a cinematic gallery with:
+- Material samples.
+- Architectural drawings.
+- Interior details.
+- Team collaboration.
+- Studio environment.
+
+Add subtle image transitions and elegant captions.
+
+Location:
+Albion, Brisbane, Queensland, Australia.
+
+## SECTION 11 — CUSTOMER PROOF
+
+Headline:
+
+"CONFIDENCE STARTS
+WITH COLLABORATION."
+
+Make customer proof more visible.
+
+Use genuine public testimonials and verifiable customer reviews where available.
+
+If genuine testimonials cannot be accessed, do not fabricate any.
+
+Instead, create a trust-focused section featuring verified information:
+
+- Family-owned business.
+- 35+ years of combined experience.
+- Multi-licensed design-and-construct capability.
+- QBCC Designer Licence 1282335.
+- QBCC Builder Licence 15150279.
+
+Present these as premium editorial trust elements.
+
+Do not invent review counts, star ratings, or awards.
+
+## SECTION 12 — FINAL CONVERSION SECTION
+
+Create a cinematic, high-impact CTA.
+
+Use a beautiful residential architectural image.
+
+Headline:
+
+"EVERY GREAT HOME
+BEGINS WITH A CONVERSATION."
+
+Supporting text:
+
+"Have a property, renovation, or design idea in mind? Let's explore what is possible."
+
+Primary CTA:
+LET'S CREATE
+
+Secondary CTA:
+EMAIL OUR TEAM
+
+Link the primary CTA to the contact section.
+
+Link the email CTA to info@ironsidedh.com.au.
+
+## SECTION 13 — CONTACT FORM
+
+Create a premium contact section.
+
+Headline:
+
+"TELL US WHAT
+YOU'RE ENVISIONING."
+
+LEFT:
+Elegant architectural image and contact information.
+
+Email:
+info@ironsidedh.com.au
+
+Location:
+Albion, Brisbane QLD 4010, Australia.
+
+Licences:
+QBCC 1282335 — Designer.
+QBCC 15150279 — Builder (Open).
+
+RIGHT:
+Create a beautifully styled enquiry form.
+
+Fields:
+
+- First Name.
+- Last Name.
+- Email.
+- Phone.
+- Project Type.
+- Project Location.
+- Tell Us About Your Project.
+
+Project Type options:
+- New Home Design.
+- Renovation.
+- Extension.
+- 3D Visualisation.
+- Interior Design.
+- Design & Construct.
+- Builder or Developer Enquiry.
+- Other.
+
+Include:
+- Validation.
+- Accessible labels.
+- Clear error messages.
+- Loading state.
+- Success state.
+
+Do not claim that the form sends enquiries unless an actual backend is configured.
+
+## SECTION 14 — FOOTER
+
+Use the actual brand colours.
+
+Include:
+- Official logo.
+- Short business description.
+- Homepage navigation.
+- Services.
+- Portfolio.
+- Email.
+- Instagram.
+- Location.
+- Both QBCC licence numbers.
+
+Closing statement:
+
+"THOUGHTFULLY DESIGNED.
+CONSIDERED IN EVERY DETAIL."
+
+Add an elegant Back to Top interaction.
+
+# 08. MOTION DESIGN
+
+Use Framer Motion as the primary animation system.
+
+Use GSAP only when a complex scroll effect genuinely requires it.
+
+Required animations:
+
+1. Cinematic hero reveal.
+2. Staggered heading animation.
+3. Image clipping-mask reveals.
+4. Scroll-triggered section transitions.
+5. Smooth parallax photography.
+6. Animated portfolio image transitions.
+7. Elegant typography reveals.
+8. Service panel hover animations.
+9. Interactive project lightbox.
+10. Before-and-after image slider.
+11. Animated design process timeline.
+12. Smooth navigation transitions.
+13. Refined button hover interactions.
+14. Subtle image zoom.
+15. Staggered footer reveal.
+
+Motion should feel intentional and expensive.
+
+Avoid excessive bouncing, spinning, glowing, or random animation.
+
+Maintain excellent mobile performance.
+
+Respect prefers-reduced-motion.
+
+# 09. IMAGE QUALITY AND PERFORMANCE
+
+Image loading must be fast across the entire website.
+
+Use authentic Ironside Designer Homes assets wherever available.
+
+Prioritize:
+- Official architectural portfolio images.
+- Official 3D renders.
+- Team portraits.
+- Interior design photographs.
+- Studio photographs.
+
+Do not invent actual completed projects.
+
+Do not use unrelated stock photographs and label them as real Ironside projects.
+
+### Optimization requirements
+
+- Prefer AVIF and WebP.
+- Use locally optimized images when possible.
+- Compress oversized images.
+- Use responsive srcset and sizes.
+- Hero image must load eagerly.
+- Set fetchPriority="high" for the main hero.
+- Lazy-load below-the-fold images.
+- Load portfolio thumbnails before full-resolution images.
+- Use a lightbox for full-resolution gallery images.
+- Specify image width and height.
+- Avoid duplicate requests.
+- Avoid loading every gallery image simultaneously.
+- Do not use huge base64 photographs.
+- Do not rely on random external image URLs.
+- Never invent image filenames or URLs.
+
+If an original asset is unavailable, clearly identify it and use a suitable representative image without misrepresenting it.
+
+# 10. SEO
+
+Target relevant search themes:
+
+- Building designer Brisbane.
+- Residential building design Brisbane.
+- Custom home design Brisbane.
+- Home renovations Brisbane.
+- House extensions Brisbane.
+- Architectural 3D visualisation Brisbane.
+- Residential design and construct Brisbane.
+- Building design Albion.
+- Custom residential design Queensland.
+
+Suggested SEO title:
+
+Ironside Designer Homes | Building Design & Custom Homes Brisbane
+
+Suggested meta description:
+
+Explore custom residential design, renovations, extensions and 3D visualisation with Ironside Designer Homes, combining creative design and construction expertise in Brisbane.
+
+Implement:
+- Semantic HTML.
+- One H1.
+- Proper H2/H3 hierarchy.
+- Meta title and description.
+- Canonical URL.
+- Open Graph tags.
+- Image alt text.
+- LocalBusiness structured data.
+- Relevant service descriptions.
+- Sitemap.
+- robots.txt.
+- Descriptive internal anchor links.
+
+Do not keyword-stuff or invent business claims.
+
+# 11. TECHNICAL STACK
+
+Build a real, functional React application.
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Framer Motion.
+- GSAP when necessary.
+- Lucide React.
+
+Use modular components:
+
+- Header.
+- MobileMenu.
+- HeroSection.
+- BrandStatement.
+- FoundersSection.
+- ServicesSection.
+- ProjectsGallery.
+- ProjectModal.
+- VisualisationSection.
+- DesignProcess.
+- BuildPathways.
+- InteriorDesignSection.
+- StudioSection.
+- TrustSection.
+- ContactCTA.
+- ContactForm.
+- Footer.
+
+Use clean, reusable code.
+
+All buttons, navigation links, interactions, sliders, and forms must work.
+
+Do not create additional routes.
+
+# 12. RESPONSIVE DESIGN
+
+Design specifically for:
+
+- 360px mobile.
+- 390px mobile.
+- 430px mobile.
+- 768px tablet.
+- 1024px laptop.
+- 1440px desktop.
+- 1920px large desktop.
+
+Do not simply shrink desktop layouts.
+
+Use intentional mobile compositions.
+
+Ensure:
+- No horizontal overflow.
+- Readable typography.
+- Proper image cropping.
+- Accessible navigation.
+- Touch-friendly controls.
+- Optimized animations.
+- Consistent spacing.
+
+# 13. FINAL DESIGN QUALITY CONTROL
+
+Before finishing, verify:
+
+DESIGN:
+- Actual Ironside brand palette.
+- Bold Syne typography.
+- Manrope body font.
+- Cormorant Garamond editorial accents.
+- Premium architectural presentation.
+- Strong visual hierarchy.
+- Consistent spacing.
+- Cohesive imagery.
+- Distinctive section layouts.
+
+BUSINESS:
+- Correct business identity.
+- Josh and Jesse.
+- 35+ years combined experience.
+- Residential design.
+- Renovations and extensions.
+- 3D visualisation.
+- Design and construction flexibility.
+- Interior design collaboration.
+- Studio location.
+- Accurate QBCC information.
+
+FUNCTIONALITY:
+- All navigation links work.
+- Smooth scrolling works.
+- Portfolio interactions work.
+- Project modal works.
+- Image comparison slider works.
+- Contact form validates.
+- Email links work.
+- Instagram link works.
+- Mobile menu works.
+- Back to Top works.
+
+PERFORMANCE:
+- No broken images.
+- No unnecessary image downloads.
+- Correct loading priorities.
+- Responsive images.
+- No layout shifts.
+- No console errors.
+- Optimized mobile experience.
+
+# FINAL CREATIVE DIRECTION
+
+The final website should look like a premium international architectural design studio with a distinctive Australian identity.
+
+Prioritize these five things above everything else:
+
+1. A breathtaking architectural hero with bold typography.
+2. An extraordinary project portfolio with storytelling.
+3. A visually impressive 3D visualisation section.
+4. A sophisticated design-and-construction positioning.
+5. Beautiful, smooth, high-quality animations.
+
+Use the existing Ironside brand colours as the foundation.
+
+Do not turn this into a generic builder website.
+
+Do not create multiple pages.
+
+Do not add designer promotional content.
+
+Do not invent business facts or customer proof.
+
+Do not merely describe the website.
+
+BUILD THE COMPLETE FUNCTIONAL ONE-PAGE WEBSITE NOW.

@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  /* Extracted Ironside Designer Homes Brand Palette:
+     High-contrast architectural charcoal/ink, warm honed limestone & travertine neutrals,
+     and restrained aged brass accents. */
+  --ironside-ink: #141413;
+  --ironside-charcoal: #1E1D1B;
+  --ironside-graphite: #2B2926;
+  --ironside-stone: #F6F4EF;
+  --ironside-paper: #FDFCFA;
+  --ironside-travertine: #EAE5DC;
+  --ironside-sand: #D9D2C5;
+  --ironside-muted: #5C574F;
+  --ironside-muted-dark: #A9A297;
+  --ironside-brass: #9C8056;
+  --ironside-brass-light: #C4A77D;
+  --ironside-hairline: rgba(20, 20, 19, 0.12);
+  --ironside-hairline-dark: rgba(246, 244, 239, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--ironside-stone);
+    color: var(--ironside-ink);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    font-feature-settings: "ss01" on, "cv01" on;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Syne", sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-editorial {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  .font-body {
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Architectural micro-utilities */
+.arch-hairline {
+  border-color: var(--ironside-hairline);
+}
+
+.arch-hairline-dark {
+  border-color: var(--ironside-hairline-dark);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Editorial nav hover underline */
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline[data-active="true"]::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Custom subtle range slider for architectural controls */
+input[type="range"].arch-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].arch-slider::-webkit-slider-runnable-track {
+  height: 2px;
+  background: rgba(246, 244, 239, 0.25);
+}
+
+input[type="range"].arch-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  background: var(--ironside-brass-light);
+  border: 2px solid var(--ironside-ink);
+  margin-top: -6px;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].arch-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

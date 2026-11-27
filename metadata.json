@@ -1,0 +1,6 @@
+{
+  "name": "Ironside Designer Homes",
+  "description": "Custom residential building design, renovations, extensions, 3D visualisation, and design-and-construct expertise in Albion, Brisbane.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
